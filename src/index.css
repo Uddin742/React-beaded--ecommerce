@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  /* Remove forced white text in dark mode – let Tailwind handle */
+  color: #213547;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  display: block;
+  background-color: #ffffff;
+  color: #213547;
+}
+
+/* Headings */
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* Buttons (Keep minimal, let Tailwind handle main styles) */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+/* remove forced button hover */
+button:hover {
+  border-color: inherit;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
+}
+
+/* ---- Header ---- */
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  list-style: none;
+}
+
+main {
+  padding-top: 70px;
+  /* Push content below fixed header */
+}
+
+/* Nav links */
+header ul {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 20px;
+  text-transform: uppercase;
+  color: #000;
+  padding: 4px 8px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  transition: border 0.3s ease, color 0.3s ease;
+  display: inline-block;
+}
+
+.nav-link:hover {
+  border: 2px solid #000;
+  color: #000;
+}
+
+/* ---- Swiper Arrows ---- */
+.custom-prev,
+.custom-next {
+  position: static !important;
+  /* keep below swiper */
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #000;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+.custom-prev:hover,
+.custom-next:hover {
+  background: #000;
+  color: #fff;
+}
